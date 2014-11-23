@@ -8,8 +8,8 @@
 * [Ferram's Launch Vehicle Tutorial](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram%27s-Launch-Vehicle-Tutorial)
 * [Equatorial Orbit from High Latitudes](https://github.com/NathanKell/RealSolarSystem/wiki/Equatorial-Orbits-from-Non-Equatorial-Launch-Sites)
 
-###Other Wikis  
-[Real Solar System](https://github.com/NathanKell/RealSolarSystem/wiki)
+###Other Wikis    
+* [Real Solar System](https://github.com/NathanKell/RealSolarSystem/wiki)
 
 ###Contributing
 * [Contributing Guidelines](https://github.com/KSP-RO/RealismOverhaul/wiki/Contributing-Guidelines)
