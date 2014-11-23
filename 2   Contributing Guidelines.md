@@ -11,15 +11,15 @@ If you do need help putting together a config file for Realism Overhaul, join us
 # Basic Steps to Contribute
 Contributing to Realism Overhaul is quite simple, and anyone can do it!
 Steps:
-Find an issue, or select an unsupported mod in the REWORK folder (or from the WIP list)
-Install that mod with Realism Overhaul (You might want to slim down your GameData folder on your testing installation of KSP, delete any mods that you're not directly testing).
-Install [URL="http://forum.kerbalspaceprogram.com/threads/35018"]PartCatalog[/URL] so you can filter out everything except the parts you want to mess with. (You may have to click 'auto-tag' the first time you launch the game with this installed.  It may take a while.)
-Check over all the parts in the part pack.
-If anything doesn't work, look at the Realism Overhaul .cfg file (located in the Realism Overhaul GameData directory) and see if you can figure out why.  If you can't, ask here, someone will be able to help you!  (For the basics of Module Manager Config Files, check out [the Module Manager OP](http://forum.kerbalspaceprogram.com/threads/55219-0-25-Module-Manager-2-5-1-(Oct-08)-Win64-must-die-edition) or ask questions.  Always ask questions.
-If you're really puzzled, often-times the output_log.txt can help.  Have a look! Search for the part you think might be causing the problem, or just look at the end of the file and see why the game crashed.
-Check the real life equivalents of the parts, make sure the stats match.
-Once you have a nice polished mod, make a Fork of the Realism Overhaul Github Repo, update your file in there, and post a Pull Request (all outlined [on the GitHub help page](https://help.github.com/articles/using-pull-requests/), or just ask for help)
-One of the Realism Overhaul caretakers will review your changes, and post them to the Realism Overhaul mod once everything looks good, and you get to be added to the list of awesome people who helped make Realism Overhaul awesome!
+* Find an issue, or select an unsupported mod in the REWORK folder (or from the WIP list)
+* Install that mod with Realism Overhaul (You might want to slim down your GameData folder on your testing installation of KSP, delete any mods that you're not directly testing).
+* Install [Part Catalog](http://forum.kerbalspaceprogram.com/threads/35018) so you can filter out everything except the parts you want to mess with. (You may have to click 'auto-tag' the first time you launch the game with this installed.  It may take a while.)
+* Check over all the parts in the part pack.
+* If anything doesn't work, look at the Realism Overhaul .cfg file (located in the Realism Overhaul GameData directory) and see if you can figure out why.  If you can't, ask here, someone will be able to help you!  (For the basics of Module Manager Config Files, check out [the Module Manager OP](http://forum.kerbalspaceprogram.com/threads/55219-0-25-Module-Manager-2-5-1-(Oct-08)-Win64-must-die-edition) or ask questions.  Always ask questions.
+* If you're really puzzled, often-times the output_log.txt can help.  Have a look! Search for the part you think might be causing the problem, or just look at the end of the file and see why the game crashed.
+* Check the real life equivalents of the parts, make sure the stats match.
+* Once you have a nice polished mod, make a Fork of the Realism Overhaul Github Repo, update your file in there, and post a Pull Request (all outlined [on the GitHub help page](https://help.github.com/articles/using-pull-requests/), or just ask for help)
+* One of the Realism Overhaul caretakers will review your changes, and post them to the Realism Overhaul mod once everything looks good, and you get to be added to the list of awesome people who helped make Realism Overhaul awesome!
 
 Remember: No one starts out good at programming, or making KSP config files.  
 "Sucking at something is the first step to being sorta good at something!" 
