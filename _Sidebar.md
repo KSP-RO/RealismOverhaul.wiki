@@ -3,7 +3,13 @@
 * [Q&A](https://github.com/KSP-RO/RealismOverhaul/wiki/Q&A)  
 
 ###Guides
-* [Engine Usage](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage)
+* [Engine Usage and Stage Sizing](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing)
+* [Ferram's Ascent Profile TWR Guide](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram-on-Ascent-Profile---TWR)
+* [Ferram's Launch Vehicle Tutorial](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram%27s-Launch-Vehicle-Tutorial)
+* [Equatorial Orbit from High Latitudes](https://github.com/NathanKell/RealSolarSystem/wiki/Equatorial-Orbits-from-Non-Equatorial-Launch-Sites)
+
+###Other Wikis  
+[Real Solar System](https://github.com/NathanKell/RealSolarSystem/wiki)
 
 ###Contributing
 * [Contributing Guidelines](https://github.com/KSP-RO/RealismOverhaul/wiki/Contributing-Guidelines)
