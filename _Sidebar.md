@@ -6,3 +6,4 @@
 
 ###Contributing
 * [Contributing Guidelines](https://github.com/KSP-RO/RealismOverhaul/wiki/Contributing-Guidelines)
+* [Making a Pull Request](https://help.github.com/articles/using-pull-requests/)
