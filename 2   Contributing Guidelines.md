@@ -8,7 +8,7 @@ We *love* contributions. Please don't worry if something has already been report
 
 If you do need help putting together a config file for Realism Overhaul, join us on the Realism Overhaul IRC channel, found at irc.esper.net - channel #RO [Link to IRC Webchat](http://webchat.esper.net/?channels=RO) or [Link to HexChat - Free IRC Client](https://hexchat.github.io/)
 
-# Basic Steps to Contribute
+## Basic Steps to Contribute
 Contributing to Realism Overhaul is quite simple, and anyone can do it!
 Steps:
 * Find an issue, or select an unsupported mod in the REWORK folder (or from the WIP list)  
