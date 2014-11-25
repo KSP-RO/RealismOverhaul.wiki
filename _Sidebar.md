@@ -3,6 +3,7 @@
 * [Q&A](https://github.com/KSP-RO/RealismOverhaul/wiki/Q&A)  
 
 ###Guides
+* [Your First RO Rocket](https://github.com/KSP-RO/RealismOverhaul/wiki/First-RO-Rocket)
 * [Engine Usage and Stage Sizing](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing)
 * [Ferram's Ascent Profile TWR Guide](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram-on-Ascent-Profile---TWR)
 * [Ferram's Launch Vehicle Tutorial](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram%27s-Launch-Vehicle-Tutorial)
