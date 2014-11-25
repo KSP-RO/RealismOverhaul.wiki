@@ -71,7 +71,7 @@ Next we add some winglets to make the rocket a bit easier to control in the atmo
 ![](http://i.imgur.com/4SC2G2m.png)
 Our finished rocket is quite nice, isn't it? I hope this guide helps you construct some realistic rockets of your own. One more tip - once you finish a rocket, it's a good idea to save the whole of it (without the payload) as a subassembly, putting the number of tonnes it can lift to orbit in the description. Reusing rockets can save you a lot of time! Thanks for reading, and fly safe!
 
-For more information, and more detailed information on how to size stages, or launch ascent profiles, check out these helpful guides:
-[Engine Usage and Stage Sizing](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing)
-[Ferram on Ascent Profile TWR](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram-on-Ascent-Profile---TWR)
-[Ferram's Launch Vehicle Tutorial](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram%27s-Launch-Vehicle-Tutorial)
+For more information, and more detailed information on how to size stages, or launch ascent profiles, check out these helpful guides:  
+[Engine Usage and Stage Sizing](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing)  
+[Ferram on Ascent Profile TWR](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram-on-Ascent-Profile---TWR)  
+[Ferram's Launch Vehicle Tutorial](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram%27s-Launch-Vehicle-Tutorial)  
