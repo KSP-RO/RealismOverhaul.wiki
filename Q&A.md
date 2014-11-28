@@ -26,6 +26,8 @@ Other Options:
 1. You can also install the patch that creates mission control centers at every launch site. To do so, you can either install it directly (https://dl.dropboxusercontent.com/u/80983870/RemoteTech_Settings.cfg), or you can delete the file GameData/RemoteTech/RemoteTech_Settings.cfg, then use ckan install RemoteTech-Config-RSS 0.0
 2. Put a 6-kerbal craft with the appropriate hardware directly near the launch site, so that you have a mission control center there. (To send science back however, you have to go to the original mission control.) 
 
-##
+## Throttling
+Only some engines feature the ability to throttle. This is a reflection of their real-life attributes. 
+If you are looking for throttleable engines, try the Lunar Descent and Ascent engines, or the Space Shuttle Main Engines.
 
 # Bugs
