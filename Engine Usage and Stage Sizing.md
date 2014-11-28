@@ -41,4 +41,4 @@ The final thing you'll want to consider in sizing your rocket is Delta-V.  An ef
 A decent number is about 9.6km/s.
 
 For the rest of your rocket, a Delta-V chart like this one can help immensely:
-![Real Solar System Delta-V Map](http://i.imgur.com/WGOy3qT.png)
+[![Real Solar System Delta-V Map](http://i.imgur.com/WGOy3qTl.png)](http://i.imgur.com/WGOy3qT.png)
