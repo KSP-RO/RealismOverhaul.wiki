@@ -14,3 +14,7 @@ Growing up on Kerbin, we often learn facts about the universe that just don't ap
 3. **Myth:** All fuels are created equal.
 
     **Fact:** In fact, rocket fuels are the subjects of books and hundreds of thousands of hours of research.  Each type of fuel is carefully selected for it's strengths and compatibility with the mission profile.  Kerosene-liquid oxygen (Kerolox), liquid hydrogen-liquid oxygen (Hydrolox), and hypergolics are the three most common fuel types for chemical rocket engines, and each have their advantages and disadvantages.  Nuclear-Thermal Rockets (NTR) in most reference designs 'burn' liquid hydrogen, though are capable of using other fuels such as ammonia, methane, and water.  _Ignition!_ by John D. Clark is an entertaining informal history of the subject of rocket fuels.
+
+4. **Myth:** Rocket engines are infinitely restartable
+
+    **Fact:** In fact, restarting an engine is a tricky prospect and requires just the right conditions, and most engines only have a limited number of restarts.  Issues such as zero-gravity causing fuel to float away from the engine further complicate the matter.
