@@ -21,4 +21,4 @@ Growing up on Kerbin, we often learn facts about the universe that just don't ap
 
 5. **Myth:** Gyroscopes are magical all-powerful devices.
 
-    *Fact:** In fact, attitude on spacecraft is often handled through the use of gimbaled thrust and reaction control thrusters.  gyroscopes have limited ability to modify the attitude of a spacecraft, especially under thrust.
+    **Fact:** In fact, attitude on spacecraft is often handled through the use of gimbaled thrust and reaction control thrusters.  gyroscopes have limited ability to modify the attitude of a spacecraft, especially under thrust.
