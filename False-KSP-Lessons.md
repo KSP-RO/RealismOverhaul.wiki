@@ -1,1 +1,3 @@
-1. Rocket engines throttle (they don't, with few exceptions).
+1. Rocket engines throttle (they don't, with few exceptions). In fact, very few rocket engines throttle; engines designed for landing (like the LMDE) do--that's called deep throttling, and the LMDE got down to about 10% max thrust--and some modern first-stage engines do, to decrease G loads on the crew (called shallow throttling, i.e. down to 70% or so).
+
+2. A "gravity turn" means flying up to 10km and pitching over 45 degrees.
