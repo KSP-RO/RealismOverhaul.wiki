@@ -9,7 +9,7 @@ Growing up on Kerbin, we often learn facts about the universe that just don't ap
 
 2. **Myth:** A "gravity turn" means flying up to 10km and pitching over 45 degrees.
 
-    **Fact: **In fact, a gravity turn is exactly what its name implies: a turn caused by gravity. To perform one, kick over to about 85 degrees pitch when you reach 100m/s (or slower, if you have higher than 1.5 liftoff TWR). Then *don't touch the controls* and, as the name implies, *let gravity turn you*. This is because every instant of time your engine is adding horizontal and vertical velocity, but gravity is only subtracting vertical velocity; this will tend to pull your velocity vector "down" over time, and the air will keep your rocket aligned with the velocity vector.
+    **Fact:** In fact, a gravity turn is exactly what its name implies: a turn caused by gravity. To perform one, kick over to about 85 degrees pitch when you reach 100m/s (or slower, if you have higher than 1.5 liftoff TWR). Then *don't touch the controls* and, as the name implies, *let gravity turn you*. This is because every instant of time your engine is adding horizontal and vertical velocity, but gravity is only subtracting vertical velocity; this will tend to pull your velocity vector "down" over time, and the air will keep your rocket aligned with the velocity vector.
 
 3. **Myth:** All fuels are created equal.
 
