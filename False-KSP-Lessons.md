@@ -5,7 +5,7 @@ Growing up on Kerbin, we often learn facts about the universe that just don't ap
 
 1. #### Myth: Rocket engines all throttle down to 0.1%.
 
-    **Fact:** In fact, very few rocket engines throttle; engines designed for landing (like the LMDE) do--that's called deep throttling, and the LMDE got down to about 10% max thrust--and some modern first-stage engines do, to decrease G loads on the crew (called shallow throttling, i.e. down to 70% or so).  The RS-25 Space Shuttle Main Engine (SSME) is an example of the latter.
+    **Fact:** In fact, very few rocket engines throttle. Engines designed for landing (like the LMDE) do, that's called deep throttling, and the LMDE got down to about 10% max thrust. Some modern first-stage engines do, to decrease G loads on the crew (called shallow throttling, i.e. down to 70% or so).  The RS-25 Space Shuttle Main Engine (SSME) is an example of the latter. Other than that, engines do not throttle.
 
 2. #### Myth: A "gravity turn" means flying up to 10km and pitching over 45 degrees.
 
