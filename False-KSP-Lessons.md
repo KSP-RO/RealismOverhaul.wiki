@@ -17,7 +17,7 @@ Growing up on Kerbin, we often learn facts about the universe that just don't ap
 
 4. **Myth:** Rocket engines are infinitely restartable.
 
-    **Fact:** In fact, restarting an engine is a tricky prospect and requires just the right conditions, and most engines only have a limited number of restarts.  [Issues such as freefall causing propellants to float away from their feed lines complicate the matter.](http://en.wikipedia.org/wiki/Ullage#Rocketry) To solve this, LVs use small motors called "ullage motors" to settle the propellants before igniting their main engines. Spacecraft often use RCS for this purpose.
+    **Fact:** In fact, restarting an engine is a tricky prospect and requires just the right conditions, and most engines only have a limited number of restarts.  [Issues such as freefall causing propellants to float away from their feed lines complicate the matter.](http://en.wikipedia.org/wiki/Ullage#Rocketry) To solve this, LVs use small motors called "ullage motors" to settle the propellants before igniting their main engines. Spacecraft often use RCS for this purpose. Assuming propellants are settled, the engine must be able to ignite; most first stage engines have only one ignition (often provided externally), though some upper stage engines have multiple ignitions. Because of their simplicity--needing neither to ignite their propellants nor spin up a turbopump--pressure-fed hypergolic engines have effectively infinite ignitions. Indeed, that's all RCS is: sets of small hypergolic (or catalyzed monopropellant or cold-gas) pressure-fed engines.
 
 5. **Myth:** Gyroscopes are magical all-powerful devices, you can turn a spacecraft on a dime with them.
 
