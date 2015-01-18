@@ -18,3 +18,7 @@ Growing up on Kerbin, we often learn facts about the universe that just don't ap
 4. **Myth:** Rocket engines are infinitely restartable
 
     **Fact:** In fact, restarting an engine is a tricky prospect and requires just the right conditions, and most engines only have a limited number of restarts.  Issues such as zero-gravity causing fuel to float away from the engine further complicate the matter.
+
+5. **Myth:** Gyroscopes are magical all-powerful devices.
+
+    *Fact:** In fact, attitude on spacecraft is often handled through the use of gimbaled thrust and reaction control thrusters.  gyroscopes have limited ability to modify the attitude of a spacecraft, especially under thrust.
