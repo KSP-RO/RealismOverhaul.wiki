@@ -12,6 +12,6 @@ Overview of the changes you can expect to see (check out the Guides for more in-
 * Solar Panels don't produce magical amounts of electricity, but they are much lighter.
 * RTGs don't produce magical amounts of electricity, but many systems don't need as much electricity.
 * Reaction wheels aren't magically powerful anymore, just like real life. (They still don't require momentum dumping).
-* We support rockets from 1 foot in diameter and less than a tonne in mass all the way up to 100,000 tonne monstrosities.
+* We support rockets from 30cm / 1 foot in diameter and less than a tonne in mass all the way up to 100,000 tonne monstrosities.
 
 Realism Overhaul currently supports installation via [CKAN](https://github.com/KSP-CKAN/CKAN/wiki), and we highly recommend you try it out, it makes the installation process so much smoother!
