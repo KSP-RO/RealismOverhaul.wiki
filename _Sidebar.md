@@ -18,3 +18,4 @@
 ###Contributing
 * [Contributing Guidelines](https://github.com/KSP-RO/RealismOverhaul/wiki/Contributing-Guidelines)
 * [Making a Pull Request](https://help.github.com/articles/using-pull-requests/)
+* [Creating a RealPlume](https://github.com/KSP-RO/RealismOverhaul/wiki/Creating-a-Plume)
