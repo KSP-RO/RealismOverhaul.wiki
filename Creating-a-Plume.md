@@ -135,3 +135,32 @@ The final step is to save your adjustments into the config file.  Go back to the
 And save your config! That's it, you're done! You don't need to tweak any of the other effects, since the same scaling is applied to them.
 
 Happy Plume Configuring!
+
+##Full Configs
+[SmokeScreen thread is a great starting point.](http://forum.kerbalspaceprogram.com/threads/71630)  It's likely I'll just provide screenshots to Sarbian and direct you there forever.
+
+##Troubleshooting
+In creating these configs, I've run into a few issues with easy solutions.
+###I edited the config file, and use the alt+f11 ModuleManager Reload, now no particles show up.
+Don't know why this happens, but it does sometimes.  I suspect the particles got unloaded out of RAM somehow.  Relaunch the game, and it'll be resolved.
+
+###My effects aren't showing up at all.
+Most often, this is due to a misnamed `transformName`.  Check the part config in the `ModuleManager.ConfigCache` to make sure you have the correct one.  Also can be due to not adding the %powerEffectName to your current engine config, make sure you added that correctly:
+
+        @MODULE[ModuleEngines*]
+        {
+            @name = ModuleEnginesRF
+        }
+        @MODULE[ModuleEngineConfigs]
+        {
+            %type = ModuleEnginesRF
+            @CONFIG[RD-180]   //Add the effect to every engine config
+            {
+                %powerEffectName = Kerolox-Lower
+            }
+        }
+
+If all that fails, it could be because of a typo in the generic pre-fabbed effect itself. This is relatively unlikely, since it'd affect a great many other parts.  Check in on the [RealismOverhaul IRC channel](http://webchat.esper.net/?channels=RO) and see if this is the case so we can fix it.
+
+###The Plume doesn't look right, RABBLE RABBLE RABBLE!
+That's exactly why we created this generic plume process, if there are tweaks to a generic plume's appearance that you think should be made, make 'em, and submit it as a pull request.  We'll be happy to have it!
