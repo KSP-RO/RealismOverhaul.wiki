@@ -1,10 +1,4 @@
 #RealPlume
-[Step 1 - Select your engine](###Step 1 - Select your engine)  
-[Step 1 - Select your engine](###Step 2 - Select a Prefabbed Plume)  
-[Step 1 - Select your engine](###Step 3 - Add the Plume to the Part)  
-[Step 1 - Select your engine](###Step 4 - Tweak the plume to match the Part)  
-[Step 1 - Select your engine](###Step 5 - Saving Your Tweaks)  
-
 RealPlume is a mod that's contained within Realism Overhaul, adding realistic plume effects to all the engines supported by Realism Overhaul using the SmokeScreen Mod by Sarbian.  The easiest way to add a plume to an engine is using the pre-fabricated plumes in the `GameData/RealismOverhaul/SmokeScreen_EffectCfgs/_Generic_Plumes/` directory.  The first section that follows describes how to add a generic plume to an engine.  The next section shows examples of what each parameter does to the plume, and how to edit a plume config appropriately.
 
 ##Generic Configs
