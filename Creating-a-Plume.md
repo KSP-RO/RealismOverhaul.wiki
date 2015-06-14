@@ -30,7 +30,7 @@ This part is pretty easy.  Add a config to the `GameData/RealismOverhaul/SmokeSc
             localPosition = 0,0,0           //Any offset needed
             fixedScale = 1                  //Size adjustment to resize to engine
             energy = 1                      //Adjust length of plume
-            speed = 1                       //Adjust speed on resize, 
+            speed = 1                       //Adjust speed to fit resize, 
                                             //generally close to 1:1 with scale.
         }
         @MODULE[ModuleEngines*]
@@ -62,10 +62,9 @@ Alternately, you can add multiple `PLUME` blocks if the different `ModuleEngineC
             }
         }
 
-Finally, double check in the original part file for the transform name.  Nearly always called out as `thrustVectorTransformName = thrustTransform`, but there are exceptions often enough to warrant the double-check.  The `thrustVectorTransformName` always resides in the `ModuleEngines`, `ModuleEnginesFX`, or `ModuleEnginesRF` node, and it references the title given to the thrust vector in the part's game model.
+Finally, double check in the original part file for the transformName.  Nearly always called out as `thrustVectorTransformName = thrustTransform`, but there are exceptions often enough to warrant the double-check.  The `thrustVectorTransformName` always resides in the `ModuleEngines`, `ModuleEnginesFX`, or `ModuleEnginesRF` node, and it references the title given to the thrust vector in the part's game model.
 
 A nice easy way to find out exactly what it's called is to open ModuleManager's `ModuleManager.ConfigCache` in a text editor and search for your part's name in that file.
 
 ###Step 4 - Tweak the plume to match the Part
-
-Once you have your part set up with a config, it's time to go in-game and see our handiwork (and size the plume to match the part).
+Once you have your part set up with a config, it's time to go in-game and see our handiwork (and size the plume to match the part).  Your setup in-game should look something like this:
