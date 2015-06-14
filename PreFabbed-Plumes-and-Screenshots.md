@@ -28,6 +28,7 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+
 * Hydrolox-Lower
 
 * Hydrolox-Upper
@@ -42,6 +43,7 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1.2
         speed = 1
     }
+
 * Hypergolic-Lower
 * Hypergolic-Upper
 * Hypergolic-OMS-Red
@@ -57,6 +59,7 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1.5
         speed = 1.5
     }
+
 * Kerolox-Lower
 
     PLUME
@@ -69,6 +72,7 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+
 * Kerolox-Upper
 
     PLUME
@@ -81,6 +85,7 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+
 * Solid-Lower
 
     PLUME
@@ -93,6 +98,7 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+
 * Solid-Upper
 * Solid-Sepmotor
 
@@ -106,4 +112,5 @@ This page contains a list of the currently available plumes, by the name to call
         energy = 1
         speed = 1
     }
+
 * Solid-Vacuum
