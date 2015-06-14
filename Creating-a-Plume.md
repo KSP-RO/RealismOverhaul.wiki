@@ -1,10 +1,16 @@
 #RealPlume
+[Step 1 - Select your engine](###Step 1 - Select your engine)  
+[Step 1 - Select your engine](###Step 2 - Select a Prefabbed Plume)  
+[Step 1 - Select your engine](###Step 3 - Add the Plume to the Part)  
+[Step 1 - Select your engine](###Step 4 - Tweak the plume to match the Part)  
+[Step 1 - Select your engine](###Step 5 - Saving Your Tweaks)  
+
 RealPlume is a mod that's contained within Realism Overhaul, adding realistic plume effects to all the engines supported by Realism Overhaul using the SmokeScreen Mod by Sarbian.  The easiest way to add a plume to an engine is using the pre-fabricated plumes in the `GameData/RealismOverhaul/SmokeScreen_EffectCfgs/_Generic_Plumes/` directory.  The first section that follows describes how to add a generic plume to an engine.  The next section shows examples of what each parameter does to the plume, and how to edit a plume config appropriately.
 
 ##Generic Configs
 There are two benefits to using the generic configs.  First, it's a lot less work to add a plume to an engine, only having to specify a few parameters to adjust the plume to fit the engine.  Second, if we discover an inaccuracy in one of the plumes, the fix can be applied to every plume in the set by changing one config, rather than combing every engine config for the fix.
 
-###Step 1 - Select your engine:
+###Step 1 - Select your engine
 If you don't know what the engine is titled in its part file, add a `.cfg` file in your GameData directory with the following text in it:  
 
     @PART[*]:FINAL
@@ -100,7 +106,7 @@ It means your plume is moving too slowly for the expansion, you should adjust yo
 ![Plume-Tweaks-Too-Fast](http://i.imgur.com/ZpHPeAX.png)
 It might be a good idea to reduce the `speed` parameter. Finally, if your plume is a little short, or a little long, adjust the `energy` parameter to match.
 
-###Saving Your Tweaks
+###Step 5 - Saving Your Tweaks
 The final step is to save your adjustments into the config file.  Go back to the config we created earlier, and add the new values in.
 
 `liquidengine1-2.cfg`:
