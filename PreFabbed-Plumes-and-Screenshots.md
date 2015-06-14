@@ -1,4 +1,4 @@
-#Available Prefabbed Plumes for RealPlume
+#PreFabbed Plumes and Screenshots
 This page contains a list of the currently available plumes, by the name to call out in your part config.  
 ###List of Prefabs
 * Hydrogen-NTR
