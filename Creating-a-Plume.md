@@ -20,7 +20,7 @@ In general, you should select a plume based on the fuel your engine uses, and th
 [Have a look at this page for the currently available prefab plumes.](https://github.com/KSP-RO/RealismOverhaul/wiki/PreFabbed-Plumes-and-Screenshots)
 
 ###Step 3 - Add the Plume to the Part
-This part is pretty easy.  Add a config to the `GameData/RealismOverhaul/SmokeScreen_EffectCfgs/` directory (preferrably in a sub-directory named after the mod you're working with).  Here's what we're adding for the LR-79 - contained in `liquidengine1-2.cfg`:
+This part is pretty easy.  Add a config to the `GameData/RealismOverhaul/SmokeScreen_EffectCfgs/` directory (preferrably in a sub-directory named after the mod you're working with).  Here's what we're adding for the LR-79 - contained in `liquidengine1-2.cfg` (retarget for your part name instead of liquidEngine1-2, and mention what the engine actually is, as shown):
 
     @PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen] //H-1/RS-27
     {
