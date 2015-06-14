@@ -26,7 +26,7 @@ This part is pretty easy.  Add a config to the `GameData/RealismOverhaul/SmokeSc
         {
             name = Kerolox-Lower            //pre-fabbed plume you want
             transformName = thrustTransform //which transform to attach the plume
-            localRotation = 0,0,0           //Any rotation needed
+            localRotation = 0,0,0           //Optional - Any rotation needed
             localPosition = 0,0,0           //Any offset needed
             fixedScale = 1                  //Size adjustment to resize to engine
             energy = 1                      //Adjust length of plume
@@ -67,4 +67,71 @@ Finally, double check in the original part file for the transformName.  Nearly a
 A nice easy way to find out exactly what it's called is to open ModuleManager's `ModuleManager.ConfigCache` in a text editor and search for your part's name in that file.
 
 ###Step 4 - Tweak the plume to match the Part
-Once you have your part set up with a config, it's time to go in-game and see our handiwork (and size the plume to match the part).  Your setup in-game should look something like this:
+Once you have your part set up with a config, it's time to go in-game and see our handiwork (and size the plume to match the part).  Your setup in-game should look something like this (I normally do the plume configs at night, since they're easiest to see against the black sky, but screenshots look a little better during the day):  
+![Plume Tweaking Setup](http://i.imgur.com/e7dloc7.png)
+The SmokeScreen window is brought up from Blizzy's toolbar, there are generally a few different effects in play, all use the same size scale:  
+* `flamethrust` - The actual plume.  More often than not, you want to place and size this one, the rest will fall in line.
+* `flameflare` - A small spout in the nozzle to represent the high-pressure gas present there.
+* `flameslag` - An SRB effect, to represent still-burning bits of solid rocket particulate that are expelled with the flames.
+* `smokethrust` - The smoke effect for the plume.  Not all engines produce visible smoke.  
+
+If your effects don't show up here, see the **Troubleshooting** section at the end.
+
+As suggested, we're sizing the `flamethrust` effect.  Click Open Config Editor to open the text window where we can tweak the config in-game, Click Import to import the pre-fabbed config.  You'll notice that all the parameters we set above are listed at the top of the config.  You'll also notice the huge list of parameters that have already been fine-tuned in the pre-fab config.  Aren't you glad you don't have to tweak those?  There are several parameters we can set to adjust the plume to the engine:
+* `localRotation = x,y,z` - Optional. More often than not, you don't need to touch this parameter.  This rotates the effect.  Set x,y,z as a unit vector in the direction you want the plume to point.
+* `localPosition = x,y,z` - Where to place the starting point of the plume.  Adjust this first.  You most likely want to adjust the z parameter, Positive is up.
+* `fixedScale = F` - How big the effect should be, it's multiplicative. 1 is no change.
+* `energy = E` - How long the plume particles should last, also multiplicative. 1 is no change.
+* `speed = S` - How fast the particles should move, also multiplicative.  1 is no change.
+
+Everything past this should be ignored, unless you want to copy the config and make your own.  Let's see what we're dealing with for this config.  Set Atmo Density to 1, and Power(Throttle) to 1 (you may have to turn on manual inputs here)
+![Plume-Tweaks-initial](http://i.imgur.com/yTWCk1k.png)
+Right off the bat, it looks like the scale is slightly too big, and we're a bit too low.  Setting:
+
+    localPosition = 0,0,1.85
+    fixedScale = 0.75
+
+Lines it up a bit better:
+![Plume-Tweaks-Better](http://i.imgur.com/rnIf3pC.png)
+If you want, you can drag the Atmo Density slider to make sure it stays lined up as the plume expands in lower density atmospheres.  All plumes should be designed so that if it's lined up at sea level, it'll stay aligned at other pressures as well.
+If you get something like this at lower AtmoDensity:
+![Plume-Tweaks-Too-Slow](http://i.imgur.com/uWWq2dR.png)
+It means your plume is moving too slowly for the expansion, you should adjust your `speed` parameter slightly larger.  Alternately, if your plume is too stretched, like this:
+![Plume-Tweaks-Too-Fast](http://i.imgur.com/ZpHPeAX.png)
+It might be a good idea to reduce the `speed` parameter. Finally, if your plume is a little short, or a little long, adjust the `energy` parameter to match.
+
+###Saving Your Tweaks
+The final step is to save your adjustments into the config file.  Go back to the config we created earlier, and add the new values in.
+
+`liquidengine1-2.cfg`:
+
+    @PART[liquidEngine1-2]:FOR[RealPlume]:NEEDS[SmokeScreen] //H-1/RS-27
+    {
+        PLUME
+        {
+            name = Kerolox-Lower            //pre-fabbed plume you want
+            transformName = thrustTransform //which transform to attach the plume
+            localRotation = 0,0,0           //Optional - Any rotation needed
+            localPosition = 0,0,1.85        //Any offset needed
+            fixedScale = 0.75               //Size adjustment to resize to engine
+            energy = 1                      //Adjust length of plume
+            speed = 1                       //Adjust speed to fit resize, 
+                                            //generally close to 1:1 with scale.
+        }
+        @MODULE[ModuleEngines*]
+        {
+            @name = ModuleEnginesRF
+        }
+        @MODULE[ModuleEngineConfigs]
+        {
+            %type = ModuleEnginesRF
+            @CONFIG,*   //Add the effect to every engine config
+            {
+                %powerEffectName = Kerolox-Lower
+            }
+        }
+    }
+
+And save your config! That's it, you're done! You don't need to tweak any of the other effects, since the same scaling is applied to them.
+
+Happy Plume Configuring!
