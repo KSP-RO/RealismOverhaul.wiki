@@ -162,5 +162,10 @@ Most often, this is due to a misnamed `transformName`.  Check the part config in
 
 If all that fails, it could be because of a typo in the generic pre-fabbed effect itself. This is relatively unlikely, since it'd affect a great many other parts.  Check in on the [RealismOverhaul IRC channel](http://webchat.esper.net/?channels=RO) and see if this is the case so we can fix it.
 
+###The engine doesn't sound right!
+Each prefab plume config has its own set of sounds, and RealPlume is smart enough to only apply one set of sounds to a part (since that can't be swapped out by `ModuleEngineConfigs`).  RealPlume will apply the first sound set in alphabetical order (IE, if you have one Hydrolox config, and one Kerolox config, the Hydrolox sounds will be applied, and the Kerolox sounds ignored).  If you supply your own sounds in an EFFECTS node, RealPlume will use your sounds instead and ignore its own.
+
+Note that this only applies for `engage`, `disengage`, and `flameout`.  The running sound is part of the particular plume config, and will need to be overwritten in a `:FINAL` ModuleManager node if you want to change the prefab sound.
+
 ###The Plume doesn't look right, RABBLE RABBLE RABBLE!
 That's exactly why we created this generic plume process, if there are tweaks to a generic plume's appearance that you think should be made, make 'em, and submit it as a pull request.  We'll be happy to have it!
