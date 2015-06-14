@@ -17,6 +17,7 @@ This page contains a list of the currently available plumes, by the name to call
 
 ###Screenshots and Configs
 * Hydrogen-NTR
+
     PLUME
     {
         name = Hydrogen-NTR
@@ -30,6 +31,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hydrolox-Lower
 
 * Hydrolox-Upper
+
     PLUME
     {
         name = Hydrolox-Upper
@@ -44,6 +46,7 @@ This page contains a list of the currently available plumes, by the name to call
 * Hypergolic-Upper
 * Hypergolic-OMS-Red
 * Hypergolic-OMS-White
+
     PLUME
     {
         name = Hypergolic-OMS-White
@@ -55,6 +58,7 @@ This page contains a list of the currently available plumes, by the name to call
         speed = 1.5
     }
 * Kerolox-Lower
+
     PLUME
     {
         name = Kerolox-Lower
@@ -66,6 +70,7 @@ This page contains a list of the currently available plumes, by the name to call
         speed = 1
     }
 * Kerolox-Upper
+
     PLUME
     {
         name = Kerolox-Upper
@@ -77,6 +82,7 @@ This page contains a list of the currently available plumes, by the name to call
         speed = 1
     }
 * Solid-Lower
+
     PLUME
     {
         name = Solid-Lower
@@ -89,6 +95,7 @@ This page contains a list of the currently available plumes, by the name to call
     }
 * Solid-Upper
 * Solid-Sepmotor
+
     PLUME
     {
         name = Solid-Sepmotor
