@@ -72,16 +72,16 @@ A nice easy way to find out exactly what it's called is to open ModuleManager's 
 Once you have your part set up with a config, it's time to go in-game and see our handiwork (and size the plume to match the part).  Your setup in-game should look something like this (I normally do the plume configs at night, since they're easiest to see against the black sky, but screenshots look a little better during the day):  
 ![Plume Tweaking Setup](http://i.imgur.com/e7dloc7.png)
 The SmokeScreen window is brought up from Blizzy's toolbar, there are generally a few different effects in play, all use the same size scale:  
-* `flamethrust` - The actual plume.  More often than not, you want to place and size this one, the rest will fall in line.
-* `flameflare` - A small spout in the nozzle to represent the high-pressure gas present there.
-* `flameslag` - An SRB effect, to represent still-burning bits of solid rocket particulate that are expelled with the flames.
-* `smokethrust` - The smoke effect for the plume.  Not all engines produce visible smoke.  
+* `plume` - The actual plume.  Check this one second, it should line up nicely with the flare effect.  Not all engines have flares, in which case check this first.
+* `flare` - A small spout in the nozzle to represent the high-pressure gas present there.  I recommend positioning and sizing this effect, then copying the size / position to the plume config.  The prefabs are designed to line up.
+* `slag` - An SRB effect, to represent still-burning bits of solid rocket particulate that are expelled with the flames.
+* `smoke` - The smoke effect for the plume.  Not all engines produce visible smoke.  
 
 If your effects don't show up here, see the **Troubleshooting** section at the end.
 
-As suggested, we're sizing the `flamethrust` effect.  Click Open Config Editor to open the text window where we can tweak the config in-game, Click Import to import the pre-fabbed config.  You'll notice that all the parameters we set above are listed at the top of the config.  You'll also notice the huge list of parameters that have already been fine-tuned in the pre-fab config.  Aren't you glad you don't have to tweak those?  There are several parameters we can set to adjust the plume to the engine:
+As suggested, we're sizing the `flare` effect.  Click Open Config Editor to open the text window where we can tweak the config in-game, Click Import to import the pre-fabbed config.  You'll notice that all the parameters we set above are listed at the top of the config.  You'll also notice the huge list of parameters that have already been fine-tuned in the pre-fab config.  Aren't you glad you don't have to tweak those?  There are several parameters we can set to adjust the plume to the engine:
 * `localRotation = x,y,z` - Optional. More often than not, you don't need to touch this parameter.  This rotates the effect.  Set x,y,z as a unit vector in the direction you want the plume to point.
-* `localPosition = x,y,z` - Where to place the starting point of the plume.  Adjust this first.  You most likely want to adjust the z parameter, Positive is up.
+* `localPosition = x,y,z` - Where to place the starting point of the plume.  Adjust this first.  You most likely want to adjust the z parameter, Positive is in the direction of thrust.
 * `fixedScale = F` - How big the effect should be, it's multiplicative. 1 is no change.
 * `energy = E` - How long the plume particles should last, also multiplicative. 1 is no change.
 * `speed = S` - How fast the particles should move, also multiplicative.  1 is no change.
