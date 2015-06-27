@@ -164,6 +164,25 @@ Most often, this is due to a misnamed `transformName`.  Check the part config in
 
 If all that fails, it could be because of a typo in the generic pre-fabbed effect itself. This is relatively unlikely, since it'd affect a great many other parts.  Check in on the [RealismOverhaul IRC channel](http://webchat.esper.net/?channels=RO) and see if this is the case so we can fix it.
 
+###The plume and flare effects still don't line up quite right.
+Sometimes, for oddly shaped nozzles or for some size scales, you still don't get the plume to look exactly how you want.  If you want, you can tweak parameters after the fact like so:
+```
+@PART[partname]:FOR[zzRealPlume]
+{
+    @EFFECTS
+    {
+        @Solid-Lower
+        {
+            @MODEL_MULTI_PARTICLE_PERSIST[flare]
+            {
+                @localPosition = 0,0,-10
+                @fixedScale = 200
+                %offset = 199
+            }
+        }
+    }
+}
+```
 ###The engine doesn't sound right!
 Each prefab plume config has its own set of sounds, and RealPlume is smart enough to only apply one set of sounds to a part (since that can't be swapped out by `ModuleEngineConfigs`).  RealPlume will apply the first sound set in alphabetical order (IE, if you have one Hydrolox config, and one Kerolox config, the Hydrolox sounds will be applied, and the Kerolox sounds ignored).  If you supply your own sounds in an EFFECTS node, RealPlume will use your sounds instead and ignore its own.
 
