@@ -190,3 +190,14 @@ Note that this only applies for `engage`, `disengage`, and `flameout`.  The runn
 
 ###The Plume doesn't look right, RABBLE RABBLE RABBLE!
 That's exactly why we created this generic plume process, if there are tweaks to a generic plume's appearance that you think should be made, make 'em, and submit it as a pull request.  We'll be happy to have it!
+
+##Description of ModuleManager Passes for RealPlume
+`:BEFORE[RealPlume]` - Not all that special. Anything that needs to do things before PLUME nodes.
+`:FOR[RealPlume]` - Apply your PLUME nodes here
+`:AFTER[RealPlume]` - EFFECTS Remover pass goes here, this should remove all previously existing EFFECTS nodes on parts with new PLUME nodes.
+`:BEFORE[zRealPlume]` - Nothing special here.
+`:FOR[zRealPlume]` - Catchall plume configs go here in Realism Overhaul, anything without an EFFECTS node here gets a nice generic plume.
+`:AFTER[zRealPlume]` - PLUME nodes are expanded via ModuleManager here, this is where the actual EFFECTS configs are added.
+`:BEFORE[zzRealPlume]` - Nothing special here.
+`:FOR[zzRealPlume]` - Adjust the EFFECTS nodes here. 
+`:AFTER[zzRealPlume]` - Nothing special here.
