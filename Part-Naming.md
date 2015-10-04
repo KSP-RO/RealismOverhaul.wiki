@@ -1,7 +1,7 @@
 # Naming guide for new RO parts.
 this page is  WIP.
 ## Rocket Engines
-* title - this should simply be the name/designation of the engine, followed by "Series" if it's a part for a number of similar engines
+* title - this should simply be the name/designation of the engine, followed by "Series" if it's a part for a number of similar engines. If it is not a Series part, the full designation should be used, i.e. LR91 Series if the LR91 series, or LR91-AJ-3 if it is only that model.
 * manufacturer - this should be the name of the real life manufacturer of the engine.
 * description - There will be a prefacing line (followed by a newline) in the description, covering the intended pressure regime and the time period and time-period-relative TWR. after this there should be a general sentence or two describing the engine and it's use. description should also say the minimum stage diameter [at the end?],when applicable.
 
