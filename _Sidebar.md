@@ -3,6 +3,7 @@
 * [Q&A](https://github.com/KSP-RO/RealismOverhaul/wiki/Q&A)  
 
 ###Guides
+* [Getting Started in Career mode](https://github.com/KSP-RO/RealismOverhaul/wiki/Getting-started-in-Career-mode)
 * [False KSP Lessons/What to Unlearn](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons)
 * [Your First RO Rocket](https://github.com/KSP-RO/RealismOverhaul/wiki/First-RO-Rocket)
 * [Ferram's Launch Vehicle Tutorial](https://github.com/KSP-RO/RealismOverhaul/wiki/Ferram%27s-Launch-Vehicle-Tutorial)
