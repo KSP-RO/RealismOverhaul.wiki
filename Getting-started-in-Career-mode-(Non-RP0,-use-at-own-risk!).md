@@ -1,4 +1,4 @@
-# Getting started guide for Career mode
+# NOTE: Realism Overhaul career is handled by the mod [Realistic Progression Zero](https://github.com/KSP-RO/RP-0/releases) [wiki, with tutorials, HERE](https://github.com/KSP-RO/RP-0/wiki/). If you still want to attempt "stock" career in RO (and note, it is *very* broken), read the following guide.
 
 If you are totally new to Realism Overhaul this is the guide for you. I assume that you have played KSP at least once and are familiar with common terms (dV, TWR, and such), if not please look them up before reading this guide.
 
