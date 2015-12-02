@@ -11,7 +11,7 @@ Look to have at least 2.5 km/s of velocity and an apoapsis of >90 km at first st
 
 You can get away with an initial TWR for a second stage (that gets into orbit) of 0.4 if your first stage burns out at ~4.5 km/s - 5 km/s. Generally, in this case you're sending something to another planet, the moon, or to GEO.
 
-You want an orbit of ~190 km for lunar and interplanetary missions, and ~300 - 400 km if you're sending something to LEO. The higher apoapsis gives you mroe time to circularize.
+You want an orbit of ~190 km for lunar and interplanetary missions, and ~300 - 400 km if you're sending something to LEO. The higher apoapsis gives you more time to circularize.
 
 Don't be afraid to burn upwards slightly and not follow prograde once you're out of the atmosphere. It can help buy you time to get extremely heavy payloads into space. Also, don't be afraid to circularize after apoapsis; most rockets do this actually, since the lower thrust engine allows the stage to weigh less and get more dV.
 
