@@ -31,3 +31,5 @@ Only some engines feature the ability to throttle. This is a reflection of their
 If you are looking for throttleable engines, try the Lunar Descent and Ascent engines, or the Space Shuttle Main Engines.
 
 # Bugs
+
+1.  The "Science Archives" tab in the R&D building in RO/RSS/RP-0 lists all the expected RSS planets and moons correctly except "Earth" is shown as "Kerbin".
