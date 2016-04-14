@@ -73,5 +73,5 @@ Our finished rocket is quite nice, isn't it? I hope this guide helps you constru
 
 For more information, and more detailed information on how to size stages, or launch ascent profiles, check out these helpful guides:  
 [Engine Usage and Stage Sizing](https://github.com/KSP-RO/RealismOverhaul/wiki/Engine-Usage-and-Stage-Sizing)  
-[Ferram on Ascent Profile TWR](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram-on-Ascent-Profile---TWR)  
-[Ferram's Launch Vehicle Tutorial](https://github.com/NathanKell/RealSolarSystem/wiki/Ferram%27s-Launch-Vehicle-Tutorial)  
+[Ferram on Ascent Profile and TWR](https://github.com/KSP-RO/RealismOverhaul/wiki/Ferram-on-Ascent-Profile-and-TWR)  
+[Ferram's Launch Vehicle Tutorial](https://github.com/KSP-RO/RealismOverhaul/wiki/Ferram%27s-Launch-Vehicle-Tutorial)  
