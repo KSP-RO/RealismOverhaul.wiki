@@ -36,3 +36,10 @@ The antenna ranges of ground stations is also different from the 75 Mm listed in
 These three DSS stations are located in Australia, Spain and the USA, so they should be able to keep you covered most of the time.
 
 [dsn]: https://en.wikipedia.org/wiki/NASA_Deep_Space_Network#Antennas
+
+A useful tool for network planning is [Visual RemoteTech Planner for KSP](https://ryohpops.github.io/kspRemoteTechPlanner/#/settings)  
+Enter this data in the settings tab page.
+Stock Data: Real Solar System
+Range Multiplier:  1
+Range Model Type: Root
+Multiple Antenna Multiplier: 1
