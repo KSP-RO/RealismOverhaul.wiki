@@ -39,8 +39,4 @@ These three DSS stations are located in Australia, Spain and the USA, so they sh
 
 A useful tool for network planning is [Visual RemoteTech Planner for KSP](https://ryohpops.github.io/kspRemoteTechPlanner/#/settings)  
 Enter this data in the settings tab page.
-
-Stock Data: Real Solar System
-Range Multiplier:  1
-Range Model Type: Root
-Multiple Antenna Multiplier: 1
+Stock Data: Real Solar System   Range Multiplier:  1   Range Model Type: Root   Multiple Antenna Multiplier: 1
