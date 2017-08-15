@@ -16,7 +16,7 @@ Initial retirement dates will be listed for the four starting astronauts, rememb
 
 Training: Summary, Pilots require training to pilot the pod they are located in during a mission.
 
-http://i.imgur.com/F3IbNR8.png
+![add alt text](http://i.imgur.com/F3IbNR8.png)
 
 1. Proficiency Course
 2. Refresher Course
