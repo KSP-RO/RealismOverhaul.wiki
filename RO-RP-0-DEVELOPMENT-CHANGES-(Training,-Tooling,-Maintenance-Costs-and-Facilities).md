@@ -1,3 +1,5 @@
+Temporary testing .dll location 
+https://github.com/KSP-RO/RP-0/issues/749
 Make Sure you select the RP0 preset
 
 ![kct start ui](http://i.imgur.com/Ibknia8.png)
