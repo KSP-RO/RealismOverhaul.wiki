@@ -1,5 +1,6 @@
 Temporary testing .dll location 
 https://github.com/KSP-RO/RP-0/issues/749
+And use RO Dev, RP-0 Development Branches
 
 Make Sure you select the RP0 preset
 
