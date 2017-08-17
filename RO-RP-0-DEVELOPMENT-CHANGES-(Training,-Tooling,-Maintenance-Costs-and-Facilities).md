@@ -16,8 +16,6 @@ Initial retirement dates will be listed for the four starting astronauts, rememb
 ![add alt text](http://i.imgur.com/18L76CE.png)
 
 
-***
-
 Training: Summary, Pilots require training to pilot the pod they are located in during a mission.
 
 ![add alt text](http://i.imgur.com/F3IbNR8.png)
@@ -62,4 +60,7 @@ Astronaut Complex while initializing KR changes
 
 ![add alt text](http://i.imgur.com/MKRrILL.png)
 
+***
+
+See RP-0 Wiki for new Science additions https://github.com/KSP-RO/RP-0/wiki/Science
 
