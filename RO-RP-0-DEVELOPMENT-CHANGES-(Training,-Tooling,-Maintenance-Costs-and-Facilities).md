@@ -24,10 +24,12 @@ Training: Summary, Pilots require training to pilot the pod they are located in 
 2. Refresher Course
 3. Mission Course
 
-Tooling: Summary, Each procedural item may be produced with or without tooling, tooling reduces production and roll-out costs. Tooling costs are based on diameter and length and secondary tooling of a given diameter can be produced at much lower cost.
-1. Initial Purchase
-2. Secondary Purchases
-3. Tooling Maintenance
+Tooling: Summary, Each procedural item may be produced with or without tooling: tooling reduces production and roll-out costs. Tooling costs are based on diameter and length and secondary tooling of a given diameter can be produced at much lower cost.
+
+1. Initial Purchase - if the diameter (or type of part) has not been tooled before, the cost to tool is quite high. Note however that sometimes the cost may be reduced if you've tooled that diameter with another type of part (for example tooling 1.8m Tank II where you've already tooled 1.8m Tank I).
+2. Secondary Purchases - if that specific type of thing (Tank II or PLF base or stringers or...) and that diameter has been tooled, then stretching or shortening the length is fairly cheap to tool.
+
+The RP-0 GUI, on the tooling tab, will show purchased toolings and (if in the VAB/SPH) any untooled parts.
 
 ***
 
