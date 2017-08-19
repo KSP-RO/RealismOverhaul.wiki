@@ -7,7 +7,7 @@ Make Sure you select the RP0 preset
 ![kct start ui](http://i.imgur.com/Ibknia8.png)
 ![add alt text](http://i.imgur.com/7GfsyJQ.png)
 
-Spend your upgrade points (if Using KSC Switcher make sure you are at the launch site you want to start upgrading)
+Spend your upgrade points (if Using KSC Switcher make sure you are at the launch site you want to start upgrading) NOTE: On first load KCT will say 0.1BP/sec but this is a lie, it's actually 0.05BP/s base rate. Once you add an upgrade (or quit to menu and reload the game) it will display correctly.
 
 ![add alt text](http://i.imgur.com/5kqaFA4.png)![add alt text](http://i.imgur.com/mJHZ9OW.png)
 
