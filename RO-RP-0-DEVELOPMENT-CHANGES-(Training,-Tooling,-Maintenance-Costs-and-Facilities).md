@@ -1,6 +1,7 @@
 Temporary testing .dll location 
 https://github.com/KSP-RO/RP-0/issues/749
 And use RO Dev, RP-0 Development Branches
+Also requires WildBlue Tools 1.19 for crew science 
 
 Make Sure you select the RP0 preset
 
@@ -72,4 +73,5 @@ Astronaut Complex while initializing KR changes
 ***
 
 See RP-0 Wiki for new Science additions https://github.com/KSP-RO/RP-0/wiki/Science
+See RP-0 Crew Science for new extension of orbital manned science https://github.com/KSP-RO/RP-0/wiki/Crewed-Science-Extension-(Dev)
 
