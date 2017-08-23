@@ -1,9 +1,10 @@
-Temporary testing .dll location 
-https://github.com/KSP-RO/RP-0/issues/749
+Temporary testing .dll location Real Fuels and KCT  https://github.com/KSP-RO/RP-0/issues/749
+
 And use RO Dev, RP-0 Development Branches
+
 Also requires WildBlue Tools 1.19 for crew science 
 
-Make Sure you select the RP0 preset
+**Make Sure** you select the RP0 preset
 
 ![kct start ui](http://i.imgur.com/Ibknia8.png)
 ![add alt text](http://i.imgur.com/7GfsyJQ.png)
@@ -12,7 +13,7 @@ Spend your upgrade points (if Using KSC Switcher make sure you are at the launch
 
 ![add alt text](http://i.imgur.com/5kqaFA4.png)![add alt text](http://i.imgur.com/mJHZ9OW.png)
 
-Initial retirement dates will be listed for the four starting astronauts, remember to enter the Astronaut Complex to activate Kerbal Renamers changes
+Initial retirement dates will be listed for the four starting astronauts, **remember** to enter the Astronaut Complex to activate Kerbal Renamers changes
 
 ![add alt text](http://i.imgur.com/18L76CE.png)
 
@@ -27,7 +28,7 @@ Training course times and durations that the training lasts are based on the pod
 2. Refresher Course
      Retrains or updates the training time for a previously proficiency trained crew member.
 3. Mission Course
-     Trains the crew to perform upcoming missions.  
+     Trains the crew to perform upcoming missions.  (available slots = 2x crew capacity of part)
 
 * Training time is BaseTime from part multiplied by 0.5(@0) to 1.5(@1.0) base on stupidity.
 * Mission duration is BaseTime multiplied by 0.5 to 1.5 base on stupidity.
