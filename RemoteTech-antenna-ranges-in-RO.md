@@ -15,6 +15,13 @@ RO instead uses the "Root" range model. In this model, a weak antenna can link w
 
     linkRange_Root(antennaRange1, antennaRange2) = min(antennaRange1, antennaRange2) + sqrt(antennaRange1 * antennaRange2)
 
+However, the link range is limited to 100 times the omni range or 1000 times the dish range, whichever is smallest:
+
+    linkRange_Limited(range1, range2) = min(linkRange(range1, range2), min(ceiling(range1), ceiling(range2)))
+    
+    ceiling(range) =  100 * range   for omni antennas
+                     1000 * range   for dish antennas
+
 For example, the link range between a Communotron 16 (4 Mm) and a Reflectron KR-7 (75 Mm) is `4 Mm + sqrt(4 Mm * 75 Mm) = 21 Mm`.
 
 Quoting [ABZB from the KSP forums][forum-quote]:
