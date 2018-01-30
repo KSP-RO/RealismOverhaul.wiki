@@ -17,7 +17,7 @@ RO instead uses the "Root" range model. In this model, a weak antenna can link w
 
 However, the link range is limited to 100 times the omni range or 1000 times the dish range, whichever is smallest:
 
-    linkRange_Limited(range1, range2) = min(linkRange(range1, range2), min(ceiling(range1), ceiling(range2)))
+    linkRange_Limited(range1, range2) = min(linkRange(range1, range2), ceiling(range1), ceiling(range2))
     
     ceiling(range) =  100 * range   for omni antennas
                      1000 * range   for dish antennas
