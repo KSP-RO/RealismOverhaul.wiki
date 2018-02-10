@@ -18,5 +18,5 @@ The mod is in the recommended list for Realism Overhaul, so CKAN will install it
 
 Do note that time warp freezes your vessel's orientation, so you may have to stop time warp, adjust your attitude (orientation) and start time warp again.
 
-###Config File >>Coming Soon<<
+### Config File >>Coming Soon<<
 The other option is to patch the configs to bring thrusts back up to stock values. (Do note that this is not realistic)
