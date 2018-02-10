@@ -4,9 +4,9 @@ Ion engines have ridiculously high efficiency, and the efficiency only goes up a
 
 This means that a burn using ion engines will take days, months, or even years depending on how far you're going.  As an example, the DAWN probe sent by JPL to Vesta and Ceres spent 270 days continuously firing its ion thruster to get it on a trajectory to the tiny dwarf planets.  Obviously, this is not doable in Kerbal Space Program, which is why we offer two options:
 
-###Orbit Manipulator
+### Orbit Manipulator
 This excellent mod by HoneyFox will allow you to use your incredibly low-thrust engines while in on-rails time warp, allowing you to compress years-long burns into mere minutes!
-![Orbit Manipulator](http://i919.photobucket.com/albums/ad34/HoneyFox_HF/screenshot77.png)
+
 
 The mod is in the recommended list for Realism Overhaul, so CKAN will install it automatically if you'd like, and once installed all you have to do is go in-game:
 * Launch your spacecraft
