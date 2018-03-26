@@ -1,18 +1,18 @@
-#My first RO rocket - a visual guide
+# My first RO rocket - a visual guide
 Guide created by @hattivat
 
-###Let's start with a simple communication satellite
+### Let's start with a simple communication satellite
 [![](http://i.imgur.com/GgU3n9w.png)](http://i.imgur.com/GgU3n9w.png)
 Constructing such a satellite is a topic for a separate guide, for our purposes here please construct a simple one of your own. For now I would only like to draw your attention to the fact that in Realism Overhaul probe cores usually come with sizable batteries and some space for RCS propellant by default, which results in sleeker-looking satellites and lower part counts.
 
-###Let's add a decoupler and a propellant tank
+### Let's add a decoupler and a propellant tank
 [![](http://i.imgur.com/XhAvENK.png)](http://i.imgur.com/XhAvENK.png)
 In most cases you will want to use the Procedural Parts mod to create propellant tanks. It allows you to precisely adjust the size of your propellant tanks. Since in real life (and consequently in Realism Overhaul) most engines don't throttle, this ability is very important.
 
 [![](http://i.imgur.com/5d6v3FU.png)](http://i.imgur.com/5d6v3FU.png)
 You can also adjust the shape and texture of the tank to make things prettier. Since this stage will be used in orbit, and stay hidden within the fairings until then, gold foil seems appropriate.
 
-###Picking an Engine
+### Picking an Engine
 [![](http://i.imgur.com/f0B9RDb.png)](http://i.imgur.com/f0B9RDb.png)
 For our orbital manuevers we will use the Russian KB KhIMMASH S5.92/98M engine, which is used for similar purposes in real life. You can get it by installing the RLA Stockalike mod. It burns storable hypergolic propellants, which unlike most other rocket propellants can be stored indefinitely without boiling off (evaporating). Hypergolic means that the propellants ignite on contact, which makes the engine much simpler. This makes them ideal for longer missions in space. Please note that the engine is pressure-fed, which you can see when you point your mouse at it. Hypergolic pressure-fed engines are very common for in-space applications since they often can be restarted many times; RCS thrusters are just very small hypergolic pressure-fed engines.
 
@@ -22,14 +22,14 @@ Because the engine is pressure-fed, we need to have a pressurized propellant tan
 [![](http://i.imgur.com/57Aabow.png)](http://i.imgur.com/57Aabow.png)
 Let's see how we are doing. The stats which are the most important to us here are Vacuum Delta-V and TWR. As you can see, TWR is low, but not unreasonably low, which is exactly what we want for orbital maneuvers, where we are not in a hurry. Notice how a small tank can hold enough of hypergolic propellants to provide a lot of delta-v. That's because typical hypergolic propellants are dense, which means that they have a lot of weight per unit of volume - they are like a "bucket of nails".
 
-###Always use Protection!
+### Always use Protection!
 [![](http://i.imgur.com/eCuahUp.png)](http://i.imgur.com/eCuahUp.png)
 Next we add a decoupler, and a fairing base. Adjust its size so that the entire satellite can fit comfortably inside, and cover it all with a fairing.
 
 [![](http://i.imgur.com/4yXuSAa.png)](http://i.imgur.com/4yXuSAa.png)
 Pick a fairing style you like. In this case it's a simple conic fairing. Now it's time to create the upper stage propellant tank. Notice how procedural tanks' unified set of textures allows you to build rockets with a harmonious, elegant look, instead of the mismatched colors typical of stock rockets.
 
-###Mid-to-Upper Stage
+### Mid-to-Upper Stage
 [![](http://i.imgur.com/GzGZ37f.png)](http://i.imgur.com/GzGZ37f.png)
 Once we have a tank, we pick the thrust plate multi-adapter, which comes with the Procedural Fairings mods. It allows us to attach any reasonable number of engines to a propellant tank of any diameter.
 
@@ -39,11 +39,11 @@ In this case, we use it to attach three RD-0146 engines from the Soviet Engines 
 [![](http://i.imgur.com/bp7NPok.png)](http://i.imgur.com/bp7NPok.png)
 Now it's time to adjust the tank to the engines. RD-0146 engines burn liquid hydrogen, which makes them very efficient, but it's a propellant that boils off quickly, and therefore cannot be stored for long periods of time. To make it boil off somewhat less quickly, let's pick "cryogenic" as our tank type. This will add insulation to the tank, making it slightly heavier.
 
-###Status Check!
+### Status Check!
 [![](http://i.imgur.com/byVNPH2.png)](http://i.imgur.com/byVNPH2.png)
 Let's check how we are doing in terms of delta-v and TWR. RD-0146 have rather low thrust, which is the price we pay for their efficiency. However, an initial TWR of 0.88 is enough for our purposes. In general you should design your upper stages to have an initial TWR of slightly less than 1. Delta-v of 4800 m/s is about half of what we need to achieve orbit, which is great. Notice how big the tank needs to be in comparison to the previous one. That is because liquid hydrogen has low density, meaning you need a big tank to have a large amount of it in terms of mass - it's like a "bucket of feathers".
 
-###Interstage
+### Interstage
 [![](http://i.imgur.com/EnUNFPx.png)](http://i.imgur.com/EnUNFPx.png)
 To hide the engines, we pick the "interstage fairing adapter" from the Procedural Fairings mod. Note that it might initially be difficult to attach it where you want it to be. In this case, resize the part to desired dimensions before attempting to attach it, as the mod provides you with this very useful option. Simply select the part and put it anywhere in the VAB without attaching it to anything. Then right-click on it, and resize as desired.
 
