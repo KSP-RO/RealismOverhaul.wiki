@@ -2,14 +2,14 @@ Temporary testing .dll location Real Fuels and KCT  https://github.com/KSP-RO/RP
 
 And use RO Dev, RP-0 Development Branches (difficulty defaults will be set by RP-0)
 
-Also requires WildBlue Tools 1.19 or 1.41 for crew science SEE Crew Science--->
+Also requires WildBlue Tools 1.19 or 1.41 for crew science SEE Crew Science in RP0 Wiki--->
 
 **Make Sure** you select the RP0 preset for KCT
 
 ![kct start ui](http://i.imgur.com/Ibknia8.png)
 ![add alt text](http://i.imgur.com/7GfsyJQ.png)
 
-Spend your upgrade points (if Using KSC Switcher make sure you are at the launch site you want to start upgrading) NOTE: On first load KCT will say 0.1BP/sec but this is a lie, it's actually 0.05BP/s base rate. Once you add an upgrade (or quit to menu and reload the game) it will display correctly.  Note that sometimes KCT will display a +0 improvement this is just a rounding error. The amount is small but not zero.
+Spend your upgrade point (if Using KSC Switcher make sure you are at the launch site you want to start upgrading) NOTE: On first load KCT will say 0.1BP/sec but this is a lie, it's actually 0.05BP/s base rate. Once you add an upgrade (or quit to menu and reload the game) it will display correctly.  Note that sometimes KCT will display a +0 improvement this is just a rounding error. The amount is small but not zero.
 
 ![add alt text](http://i.imgur.com/5kqaFA4.png)![add alt text](http://i.imgur.com/mJHZ9OW.png)
 
@@ -37,6 +37,7 @@ Tooling: Summary, Each procedural item may be produced with or without tooling: 
 
 1. Initial Purchase - if the diameter (or type of part) has not been tooled before, the cost to tool is quite high. Note however that sometimes the cost may be reduced if you've tooled that diameter with another type of part (for example tooling 1.8m Tank II where you've already tooled 1.8m Tank I).
 2. Secondary Purchases - if that specific type of thing (Tank II or PLF base or stringers or...) and that diameter has been tooled, then stretching or shortening the length is fairly cheap to tool.
+3. Very small % changes are zero cost.
 
 The RP-0 GUI, on the tooling tab, will show purchased toolings and (if in the VAB/SPH) any untooled parts.
 
