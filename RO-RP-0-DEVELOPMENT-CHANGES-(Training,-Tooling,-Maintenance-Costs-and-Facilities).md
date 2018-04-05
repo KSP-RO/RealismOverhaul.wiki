@@ -2,9 +2,9 @@ Temporary testing .dll location Real Fuels and KCT  https://github.com/KSP-RO/RP
 
 And use RO Dev, RP-0 Development Branches (difficulty defaults will be set by RP-0)
 
-Also requires WildBlue Tools 1.19 for crew science 
+Also requires WildBlue Tools 1.19 or 1.41 for crew science SEE Crew Science--->
 
-**Make Sure** you select the RP0 preset
+**Make Sure** you select the RP0 preset for KCT
 
 ![kct start ui](http://i.imgur.com/Ibknia8.png)
 ![add alt text](http://i.imgur.com/7GfsyJQ.png)
