@@ -45,6 +45,10 @@ The RP-0 GUI, on the tooling tab, will show purchased toolings and (if in the VA
 
 Maintenance Costs: Summary, Each facility, astronaut and other sundries have a minor ongoing cost based on various factors.
 
+***
+***
+Below images are out of date (update!)
+
 ![add alt text](http://i.imgur.com/hnR7SzN.png)
 
 * Summary
@@ -66,7 +70,7 @@ Maintenance Costs: Summary, Each facility, astronaut and other sundries have a m
 
 ***
 
-Facilities: Summary, New levels and functions of many Facilities change, Multiple pads each of independent levels up to 7 can be purchased at any launch site. R&D can be leveled up to 7.  Strategy building is not currently functional as reputation has no impact. Other building costs change but retain similar function and levels.
+Facilities: Summary, New levels and functions of many Facilities change, Multiple pads each of independent levels up to 7 can be purchased at any launch site. R&D can be leveled up to 7.  Strategy building is not currently functional as reputation has no impact. Other building costs change but retain similar function and levels. When upgrading pads always make sure you keep active lower level pads and use the smallest pad for the craft to reduce cost and rollout time.
 
 Astronaut Complex while initializing KR changes
 
