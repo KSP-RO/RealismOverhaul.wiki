@@ -1,6 +1,6 @@
 In Realism Overhaul, Ion engines are scaled to match real engines, making them simultaneously hilariously overpowered, and hilariously underpowered.
 
-Ion engines have ridiculously high efficiency, and the efficiency only goes up as your input power goes up.  However, this comes at a price.  Even the most advanced ion engines we have today still only produce thrust in the range of Newtons, compared to the typical engines you might use on your spacecraft that may have thousands, maybe millions of newtons of thrust.
+Ion engines have ridiculously high efficiency, and the efficiency only goes up as your input power goes up.  However, this comes at a price.  Even the most advanced ion engines we have today still only produce thrust in the range of newtons, compared to the typical engines you might use on your spacecraft that may have thousands, maybe millions of newtons of thrust.
 
 This means that a burn using ion engines will take days, months, or even years depending on how far you're going.  As an example, the DAWN probe sent by JPL to Vesta and Ceres spent 270 days continuously firing its ion thruster to get it on a trajectory to the tiny dwarf planets.  Obviously, this is not doable in Kerbal Space Program, which is why we offer two options:
 
