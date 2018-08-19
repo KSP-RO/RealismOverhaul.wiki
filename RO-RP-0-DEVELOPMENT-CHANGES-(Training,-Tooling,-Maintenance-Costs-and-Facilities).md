@@ -24,11 +24,11 @@ Training: Summary, Pilots require training to pilot the pod they are located in 
 Training course times and durations that the training lasts are based on the pod/crew container and the stupidity of the Astronaut. see CrewTrainingTimes.cfg for base times.
 
 1. Proficiency Course 
-     Give a skill set that allows the 'naut to be trained to do missions in that crew space.
+     Give a skill set that allows the 'naut to be trained to do missions in that crew space. (base decay 4yrs)
 2. Refresher Course
      Retrains or updates the training time for a previously proficiency trained crew member.
 3. Mission Course
-     Trains the crew to perform upcoming missions.  (available slots = 2x crew capacity of part)
+     Trains the crew to perform upcoming missions.  (available slots = 2x crew capacity of part) (base decay 120days)
 
 * Training time is BaseTime from part multiplied by 0.5(@0) to 1.5(@1.0) base on stupidity.
 * Mission duration is BaseTime multiplied by 0.5 to 1.5 base on stupidity.
