@@ -6,13 +6,13 @@ Although it can work with several versions attached, better to delete all but th
 
 >How do I upgrade to a new version of RO? 
 
-###With CKAN
+### With CKAN
 * Launch up CKAN
 * Click 'Mark All Updated'
 * Click 'Go to Changes'
 * Watch the magic!
 
-###Doing it Manually
+### Doing it Manually
 Best is to delete the RO folder, and then install RO. If you install other mods also, install them before the RO.
 
 # Playing hints
