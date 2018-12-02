@@ -17,7 +17,9 @@ Initial retirement dates will be listed for the four starting astronauts, **reme
 
 
 Training: Summary, Pilots require training to pilot the pod they are located in during a mission.
-![add alt text](https://i.imgur.com/VDQWDLw.png
+
+![add alt text](https://i.imgur.com/VDQWDLw.png)
+
 ![add alt text](http://i.imgur.com/F3IbNR8.png)
 Training course times and durations that the training lasts are based on the pod/crew container and the stupidity of the Astronaut. see CrewTrainingTimes.cfg for base times.
 
