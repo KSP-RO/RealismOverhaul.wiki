@@ -47,17 +47,16 @@ Maintenance Costs: Summary, Each facility, astronaut and other sundries have a m
 
 ***
 ***
-Below images are out of date (update!)
 
 ![add alt text](http://i.imgur.com/hnR7SzN.png)
 
-* Summary
+* Mantenance
 
-![add alt text](http://i.imgur.com/b5BNUPQ.png)
+![add alt text](https://i.imgur.com/pufKNus.png)
 
 * Facilities
 
-![add alt text](http://i.imgur.com/M7sM6WO.png)
+![add alt text](https://i.imgur.com/vnN7jal.png)
 
 * Integration
 
@@ -65,8 +64,18 @@ Below images are out of date (update!)
 
 * Astronaut
 
-![add alt text](http://i.imgur.com/NtukFyi.png)
+![add alt text](https://i.imgur.com/e0qMhbz.png)
 
+* Tooling
+![add alt text](https://i.imgur.com/xYGzwkJ.png)
+
+* Training
+
+![What astronauts have](https://i.imgur.com/O4kiU83.png)
+
+* Courses
+
+![Training Courses](https://i.imgur.com/XoDVswM.png)
 
 ***
 
