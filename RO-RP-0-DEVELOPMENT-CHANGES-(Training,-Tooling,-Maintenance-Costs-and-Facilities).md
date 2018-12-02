@@ -21,6 +21,7 @@ Training: Summary, Pilots require training to pilot the pod they are located in 
 ![add alt text](https://i.imgur.com/VDQWDLw.png)
 
 ![add alt text](https://i.imgur.com/O4kiU83.png)
+
 Training course times and durations that the training lasts are based on the pod/crew container and the stupidity of the Astronaut. see CrewTrainingTimes.cfg for base times.
 
 1. Proficiency Course 
@@ -67,6 +68,7 @@ Maintenance Costs: Summary, Each facility, astronaut and other sundries have a m
 ![add alt text](https://i.imgur.com/e0qMhbz.png)
 
 * Tooling
+
 ![add alt text](https://i.imgur.com/xYGzwkJ.png)
 
 * Training
