@@ -1,8 +1,6 @@
-Temporary testing .dll location Real Fuels and KCT  https://github.com/KSP-RO/RP-0/issues/749
 
-And use RO Master, RP-0 Development Branches (difficulty defaults will be set by RP-0)
+And use RO Release, RP-0 Development Branches (difficulty defaults will be set by RP-0)
 
-Also requires WildBlue Tools 1.19 or 1.41 for crew science SEE Crew Science in RP0 Wiki--->
 
 **Make Sure** you select the RP0 preset for KCT
 
@@ -19,7 +17,7 @@ Initial retirement dates will be listed for the four starting astronauts, **reme
 
 
 Training: Summary, Pilots require training to pilot the pod they are located in during a mission.
-
+![add alt text](https://i.imgur.com/VDQWDLw.png
 ![add alt text](http://i.imgur.com/F3IbNR8.png)
 Training course times and durations that the training lasts are based on the pod/crew container and the stupidity of the Astronaut. see CrewTrainingTimes.cfg for base times.
 
