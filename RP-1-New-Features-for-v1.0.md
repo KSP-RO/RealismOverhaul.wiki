@@ -1,6 +1,4 @@
-
-And use RO Release, RP-0 Development Branches (difficulty defaults will be set by RP-0)
-
+Difficulty Defaults are set by RP-1 and the game is balanced to be played on Hard.
 
 **Make Sure** you select the RP0 preset for KCT
 
@@ -25,10 +23,8 @@ Training: Summary, Pilots require training to pilot the pod they are located in 
 Training course times and durations that the training lasts are based on the pod/crew container and the stupidity of the Astronaut. see CrewTrainingTimes.cfg for base times.
 
 1. Proficiency Course 
-     Give a skill set that allows the 'naut to be trained to do missions in that crew space. (base decay 4yrs)
-2. Refresher Course
-     Retrains or updates the training time for a previously proficiency trained crew member.
-3. Mission Course
+     Give a skill set that allows the 'naut to be trained to do missions in that crew space.
+2. Mission Course
      Trains the crew to perform upcoming missions.  (available slots = 2x crew capacity of part) (base decay 120days)
 
 * Training time is BaseTime from part multiplied by 0.5(@0) to 1.5(@1.0) base on stupidity.
@@ -90,5 +86,3 @@ Astronaut Complex while initializing KR changes
 ***
 
 See RP-0 Wiki for new Science additions https://github.com/KSP-RO/RP-0/wiki/Science
-See RP-0 Crew Science for new extension of orbital manned science https://github.com/KSP-RO/RP-0/wiki/Crewed-Science-Extension-(Dev)
-
