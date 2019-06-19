@@ -17,7 +17,6 @@
 ### Other Wikis    
 * [Real Solar System](https://github.com/NathanKell/RealSolarSystem/wiki)
 * [RP 0 - Realism overhaul career mode](https://github.com/KSP-RO/RP-0/wiki)
-* [Development Additions](https://github.com/KSP-RO/RealismOverhaul/wiki/RO-RP-0-DEVELOPMENT-CHANGES-(Training,-Tooling,-Maintenance-Costs-and-Facilities))
 
 ### Contributing
 * [Contributing Guidelines](https://github.com/KSP-RO/RealismOverhaul/wiki/Contributing-Guidelines)
