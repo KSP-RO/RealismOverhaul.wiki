@@ -1,6 +1,7 @@
 # My first RO rocket - a visual guide
 Guide created by @hattivat
 
+**### Disclaimer: This is a very old guide, with mostly outdated parts and configurations. While this page is not updated, please refer to the First rocket and early career [tutorial](https://github.com/KSP-RO/RP-0/wiki/First-Rocket-&-Early-Career-Tutorial) in RP-1.**
 ### Let's start with a simple communication satellite
 [![](http://i.imgur.com/GgU3n9w.png)](http://i.imgur.com/GgU3n9w.png)
 Constructing such a satellite is a topic for a separate guide, for our purposes here please construct a simple one of your own. For now I would only like to draw your attention to the fact that in Realism Overhaul probe cores usually come with sizable batteries and some space for RCS propellant by default, which results in sleeker-looking satellites and lower part counts.
