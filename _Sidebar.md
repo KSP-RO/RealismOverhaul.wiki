@@ -22,3 +22,4 @@
 * [Contributing Guidelines](https://github.com/KSP-RO/RealismOverhaul/wiki/Contributing-Guidelines)
 * [Making a Pull Request](https://help.github.com/articles/using-pull-requests/)
 * [Adding Plumes to Engines](https://github.com/KSP-RO/RealPlume/wiki/Adding-a-Plume-to-an-Engine)
+* [Configuring Waterfall Plumes](https://github.com/KSP-RO/RealismOverhaul/wiki/Configuring-Waterfall-Plumes)
