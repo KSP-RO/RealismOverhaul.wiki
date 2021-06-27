@@ -1,7 +1,7 @@
 V13.1.0 for KSP 
 
 # Major Updates:
-* Enable full FAR heating! Fixes to ablative heat shields to compensate. Increases to temp limits and thermal masses on some items like wings, adjust mach convection.
+* Enable full FAR heating! Fixes to ablative heat shields to compensate. Increases to temp limits and thermal masses on some items like wings, adjust mach convection. MEANER HEATING!
 
 * Many updates for Test Flight reliability and inclusion of new features. Large scale additions to TestFlight data for engine configs. 
 
@@ -58,6 +58,7 @@ Thanks to
 	@nathankell
 	@jwvanderbeck
 	@siimav
+        @blowfishpro
 	
 **Thanks to all who have given support in issues, comments and discord discussions. Your contributions are greatly valued!**
 
