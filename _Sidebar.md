@@ -23,3 +23,5 @@
 * [Making a Pull Request](https://help.github.com/articles/using-pull-requests/)
 * [Adding Plumes to Engines](https://github.com/KSP-RO/RealPlume/wiki/Adding-a-Plume-to-an-Engine)
 * [Configuring Waterfall Plumes](https://github.com/KSP-RO/RealismOverhaul/wiki/Configuring-Waterfall-Plumes)
+* ↱ [RO 13.0 Patch notes, delete this link when released](https://github.com/KSP-RO/RP-0/wiki/Change-Log-to-v1.9.0)
+* ↱ [RP-1 1.9.0 Patch notes, Delete this link when released](https://github.com/KSP-RO/RP-0/wiki/Change-Log-to-v1.9.0)
