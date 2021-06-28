@@ -8,7 +8,7 @@ V13.1.0 for KSP
 # Updates:
 *  Support for, CarnationRED Flexible parts, SSPX, ReDIRECT, Waterfall, Restock+, B9PS, Airplanes Plus (X1 Cockpit), Modular Launch Pads, Stock lights added in 1.11, 
 
-* Adds  Turpentine fuel, Hollow inter-stage support, early thrusters, small radial sep motor, KTDU417, KVD1, RD256, and others.
+* Adds Turpentine fuel, hollow inter-stage support, early thrusters, small radial sep motor, KTDU417, KVD1, RD256, and others.
 
 * Recoloring UI support for more parts such as cockpits
 
@@ -16,9 +16,11 @@ V13.1.0 for KSP
 
 * Add MMH+MON10 to generic RCS
 
-* Update plumes on several engines.
+* Update plumes on several engines
 
-* Waterfall plume support for many engines
+* Implement a Waterfall plume & audio effect configuration system
+
+* Provide Waterfall plumes for many engines
 
 # Bug Fixes
 * 	Mass fixes for SSPX parts
