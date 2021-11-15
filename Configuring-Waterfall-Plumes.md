@@ -41,8 +41,9 @@ An `ROWaterfall` node can contain the following keys and nodes:
 
 | <div style='min-width: 9em;'>Key or node name</div> | Required | <div style='min-width: 6em;'>Default value</div> | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | :-------------------------------------------------- | :------- | :----------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `autoConfig`                                        | No       | None                                             | Apply a predefined set of switchable plumes. This key will automatically configure `template`, `audio`, `MainPlumeTemplate {}`, and `ModuleEngineConfigs` integration. <br> The `position`, `rotation`, and `scale` values should be configured against the "default" variant, which can be viewed `Waterfall_Configs/_Processor/15_auto-config.cfg`. <br> Currently, two values are possible: `rcs` (default variant `rowaterfall-rcs-cold-gas-1`) and `genericThruster` (default variant `waterfall-hypergolic-white-upper-1`). |
-| `template`                                          | Yes      | N/A                                              | The desired Waterfall template name. Default Waterfall templates can be found in `Waterfall/Templates`, and RO provides supplemental templates under `Waterfall_Configs/_Templates`.                                                                                                                                                                                                                                                                                                                                              |
+| `autoConfig`                                        | No       | None                                             | Apply a predefined set of switchable plumes. This key will automatically configure `template`, `audio`, `MainPlumeTemplate {}`, and `ModuleEngineConfigs` integration. <br> The `position`, `rotation`, and `scale` values should be configured against the "default" variant, which can be viewed `GameData/RealismOverhaul/Waterfall_Configs/_Processor/15_auto-config.cfg`. <br> Currently, two values are possible: `rcs` (default variant `rowaterfall-rcs-cold-gas-1`) and `genericThruster` (default variant `waterfall-hypergolic-white-upper-1`). |
+| `template`                                          | Yes      | N/A                                              | The desired Waterfall template name. Default Waterfall templates can be found in `GameData/Waterfall/Templates`, and RO provides supplemental templates under `Waterfall_Configs/_Templates`.                                                                                                                                                                                                                                                                                                                                              |
+| `controllerSet`                                     | No       | Automatically generated based on `template`      | Specifies the set of `CONTROLLER`s to be inserted. ROWaterfall will determine a suitable set based on the main template (see `Waterfall_Configs/_Processor/90_controllers.cfg`) or fall back to a [default set](#specifying-controllers) (which is generally adequate). To specify that _no_ controllers be inserted, set the value of this key to `custom`. |
 | `audio`                                             | No       | None                                             | The audio template to use, a selection of which are available in `Waterfall_Configs/_Audio`. <br/> *While not strictly required, omitting this key will result in a silent engine.*                                                                                                                                                                                                                                                                                                                                               |
 | `moduleID`                                          | No       | Part's `name`                                    | Override the `moduleID` of the generated `ModuleWaterfallFX`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | `engineID`                                          | No       | `basicEngine`                                    | Set the `engineID` used for the throttle controller, if one is present.                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -55,6 +56,7 @@ An `ROWaterfall` node can contain the following keys and nodes:
 | `ExtraTemplate {}`                                  | No       | None                                             | This node can be used to add extra templates (ex. for verniers) to the generated `ModuleWaterfallFX`. <br/> The `template` key is required. The `transform`, `position`, `rotation`, and `scale` keys are optional and will inherit from the parent configuration if not specified. <br/> The template should use the same controllers as the main template. If not, you can add additional controllers [manually](#modifying-effects-generated-by-rowaterfall). <br/> Multiple `ExtraTemplate` nodes may be used.                |
 | `MainPlumeVariant {}`                               | No       | None                                             | Define a plume variant that can be automatically selected based on fuel type. This requires B9PartSwitch; thus the node should be declared with `:NEEDS[B9PartSwitch]`. <br> See [fuel-based plume switching](#fuel-based-plume-switching) for information on usage. <br> Multiple `MainPlumeVariant` nodes may be present.                                                                                                                                                                                                       |
 | `defaultMainPlumeVariantName`                       | No       | Automatically generated from `template`          | Override the name of the default plume variant, which will otherwise be a shortened version of the template name.                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| `useRelativeScaling`                                | No       | `false`                                          | Do not use this unless you know what you are doing. It causes plume dimensions to be interpreted as relative to the parent transform, the chief use-case being working around plume sizing errors resulting from non-uniform scaling of the part.                                                                                |
 
 ### Nozzle glow
 
@@ -258,14 +260,14 @@ You can either choose to modify the existing handwritten configs to be the right
 
 ## Modifying effects generated by ROWaterfall
 
-**Warning:** This can be fragile; do so at your own risk.
+**Warning:** This can be fragile and is generally not recommended; do so at your own risk.
 
-Modifications to effects (`ModuleWaterfallFX` or `EFFECTS`) generated by ROWaterfall can be done in `:AFTER[zROWaterfall_99_Finalize]` or a later pass. Patches *should not* be added in passes between `zROWaterfall_00` and `zROWaterfall_99`. These are used internally by ROWaterfall and their behavior could change at any time.
+Modifications to effects (`ModuleWaterfallFX` and `EFFECTS`) generated by ROWaterfall can be done in `:AFTER[zROWaterfall_Post]`. (This was historically done in `:AFTER[zROWaterfall_99_Finalize]`. While this still works, it is not recommended.)
 
 The below example modifies an `ExtraTemplate` for the `kerolox` plume variant:
 
 ```text
-@PART[ROE-LR87]:AFTER[zROWaterfall_99_Finalize]:NEEDS[Waterfall,B9PartSwitch]
+@PART[ROE-LR87]:AFTER[zROWaterfall_Post]:NEEDS[Waterfall,B9PartSwitch]
 {
     @MODULE[ModuleB9PartSwitch]:HAS[#moduleID[rowaterfallMainPlumeSwitch]]
     {
@@ -292,7 +294,7 @@ The below example modifies an `ExtraTemplate` for the `kerolox` plume variant:
 The below example changes the running effect name to `rcs`:
 
 ```text
-@PART[ROC-CSTSM]:AFTER[zROWaterfall_99_Finalize]:NEEDS[Waterfall]
+@PART[ROC-CSTSM]:AFTER[zROWaterfall_Post]:NEEDS[Waterfall]
 {
     @EFFECTS
     {
@@ -318,7 +320,7 @@ The [Waterfall wiki](https://github.com/post-kerbin-mining-corporation/Waterfall
 
 ### Specifying controllers
 
-ROWaterfall manages the insertion of `CONTROLLER`s into the Waterfall module. By default, it will insert the three standard controllers for engine templates:
+By default, ROWaterfall manages the insertion of `CONTROLLER`s into the Waterfall module. Unless directed not to do so (via `controllerSet = custom`), ROWaterfall will insert either the controllers that it knows to be suitable for a particular main template or the following set of fallbacks:
 
 ```text
 CONTROLLER
@@ -340,32 +342,21 @@ CONTROLLER
 }
 ```
 
-and RCS controllers for RCS templates:
+If your template requires a specific controller setup, specify it in `_Processor/90_controllers.cfg` by adding a new `controllerSet` default (ex. `    @ROWaterfall:HAS[#template[your-template]] { &controllerSet = your-set-name }`) to the top of the file, and the corresponding `CONTROLLER` insertion below:
 
 ```text
-CONTROLLER
+@PART:HAS[@ROWaterfall:HAS[#controllerSet[your-set-name]]]:FOR[zROWaterfall_90_Controllers]:NEEDS[Waterfall]
 {
-    name = atmosphereDepth
-    linkedTo = atmosphere_density
-}
-CONTROLLER
-{
-    name = rcs
-    linkedTo = rcs
-    thrusterTransformName = #$/ROWaterfall/transform$
+    @MODULE[ModuleWaterfallFX]:HAS[#__rowaterfall]
+    {
+        // Your controllers
+    }
 }
 ```
 
-If your template requires specialized controllers, specify them in `_Processor/90_controllers.cfg` by adding a new block to the existing ones (they should be sorted alphabetically):
+In general, `controllerSet`s should be named according to the controllers they contain (ex. `atmo-thrust-basicRand`), unless they are for a specific template.
 
-```text
-@MODULE[ModuleWaterfallFX]:HAS[@TEMPLATE:HAS[#__rowaterfall[mainPlume],#templateName[your-template-name]]]
-{
-    // At least one `CONTROLLER` node here.
-}
-```
-
-Note that this block must go *before* the default catch-all block at the end.
+The blocks in `90_controllers.cfg` should be sorted alphabetically.
 
 ### Configuring glow resize
 
