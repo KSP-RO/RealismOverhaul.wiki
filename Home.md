@@ -1,16 +1,16 @@
 # Welcome to the RealismOverhaul wiki!
 [![Soyuz Launch](http://i.imgur.com/g7AeCdwm.png)](http://i.imgur.com/g7AeCdw.png)
 
-[RO Discord](https://discord.gg/V73jjNd)
+[RO/RP-1 Discord](https://discord.gg/V73jjNd)
 
 [Installation Instructions](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)
 
 Realism Overhaul is a mod that makes Kerbal Space Program behave like real life. If you're interested in seeing what it's like to fly real (or could-be-real) rockets in the real world, this is the mod for you! Realism Overhaul does this by modifying other mods and stock parts to perform as their real-life equivalents. You can expect things to be a little harder, and rockets to be a bit bigger, but the scenes far more epic, and the accomplishment that much greater. If you're coming to Realism Overhaul from some time playing KSP, however, there's [a lot you will need to unlearn](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons).
 
-Note that RO does not support Career play out of the box. Please install [Realistic Progression One](https://github.com/KSP-RO/RP-0) in addition.
+Note that RO does not support Career play out of the box. Please install [Realistic Progression One](https://github.com/KSP-RO/RP-1) through the Express install on CKAN, and following its [install instructions](https://github.com/KSP-RO/RP-1/wiki).
 
 Overview of the changes you can expect to see (check out the Guides for more in-depth coverage):
-* You launch from Earth, out into the real solar system (via RSS). Nearly 10km/sec later you are in low Earth orbit, a 100nm parking orbit (185km).
+* You launch from Earth, out into the real solar system (via RSS). Nearly 10km/sec later you are in low Earth orbit, at a minimum height of 140km.
 * Engines use real propellants and real performance values.
 * Pods are as large as their real counterparts and mass what they should.
 * Propellant tanks have correct dry mass ratios, and you have to worry about ullage.
