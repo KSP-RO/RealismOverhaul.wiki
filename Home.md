@@ -3,7 +3,7 @@
 
 [RO/RP-1 Discord](https://discord.gg/V73jjNd)
 
-[Installation Instructions](https://github.com/KSP-RO/RP-0/wiki/RO-&-RP-1-Express-Installation-for-1.12.3)
+[Installation Instructions](https://github.com/KSP-RO/RP-1/wiki/RO-&-RP-1-Express-Installation-for-1.12.5)
 
 Realism Overhaul is a mod that makes Kerbal Space Program behave like real life. If you're interested in seeing what it's like to fly real (or could-be-real) rockets in the real world, this is the mod for you! Realism Overhaul does this by modifying other mods and stock parts to perform as their real-life equivalents. You can expect things to be a little harder, and rockets to be a bit bigger, but the scenes far more epic, and the accomplishment that much greater. If you're coming to Realism Overhaul from some time playing KSP, however, there's [a lot you will need to unlearn](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons).
 
