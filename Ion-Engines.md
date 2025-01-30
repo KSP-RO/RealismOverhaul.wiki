@@ -1,4 +1,4 @@
-In Realism Overhaul, Ion engines are scaled to match real engines, making them simultaneously hilariously overpowered, and hilariously underpowered.
+In Realism Overhaul, Ion engines are scaled to match real engines, and in comparison to stock they seem simultaneously hilariously overpowered in terms of efficiency, and hilariously underpowered in terms of thrust.
 
 Ion engines have ridiculously high efficiency, and the efficiency only goes up as your input power goes up.  However, this comes at a price.  Even the most advanced ion engines we have today still only produce thrust in the range of newtons, compared to the typical engines you might use on your spacecraft that may have thousands, maybe millions of newtons of thrust.
 
