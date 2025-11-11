@@ -21,3 +21,7 @@ Overview of the changes you can expect to see (check out the Guides for more in-
 * We support rockets from 30cm / 1 foot in diameter and less than a tonne in mass all the way up to 100,000 tonne monstrosities.
 
 Realism Overhaul currently supports installation via [CKAN](https://github.com/KSP-CKAN/CKAN/wiki), and we highly recommend you try it out, it makes the installation process so much smoother!
+
+![RO](https://github.com/KSP-RO/RealismOverhaul/blob/master/Source/RO%20Logo.png)
+
+(In case you're curious, Deraney = NathanKell)
