@@ -15,7 +15,7 @@
 
 
 ### Other Wikis    
-* [Real Solar System](https://github.com/NathanKell/RealSolarSystem/wiki)
+* [Real Solar System](https://github.com/KSP-RO/RealSolarSystem/wiki)
 * [RP-1 - Realism Overhaul Career](https://github.com/KSP-RO/RP-1/wiki)
 
 ### Contributing
